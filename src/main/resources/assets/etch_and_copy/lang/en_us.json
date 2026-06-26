@@ -1,0 +1,7 @@
+{
+  "itemGroup.etch_and_copy": "Example Mod Tab",
+  "block.etch_and_copy.example_block": "Example Block",
+  "item.etch_and_copy.example_item": "Example Item",
+  "recipe.etch_and_copy.copy_disc": "Copy Disc",
+  "item.etch_and_copy.any_music_disc": "Any Music Disc"
+}
